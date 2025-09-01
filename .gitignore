@@ -1,0 +1,11 @@
+venv/
+env/
+ENV/
+
+*.db
+*.sqlite3
+
+.env
+.env.local
+
+__pycache__/

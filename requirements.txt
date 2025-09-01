@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+psycopg2-binary # For PostgreSQL, if using. For SQLite, not strictly necessary, but good to have if you switch.
